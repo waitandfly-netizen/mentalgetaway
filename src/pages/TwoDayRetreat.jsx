@@ -253,9 +253,12 @@ export default function TwoDayRetreat() {
               transition={{ delay: 0.1 }}
               className="bg-gradient-to-br from-emerald-800 to-emerald-900 rounded-2xl p-8 text-white"
             >
-              <div className="flex items-center gap-2 mb-2">
-                <Calendar className="w-5 h-5 text-emerald-300" />
-                <p className="text-emerald-200 text-sm tracking-wider">第二梯次</p>
+              <div className="flex items-center justify-between mb-2">
+                <div className="flex items-center gap-2">
+                  <Calendar className="w-5 h-5 text-emerald-300" />
+                  <p className="text-emerald-200 text-sm tracking-wider">第二梯次</p>
+                </div>
+                <span className="bg-rose-500 text-white text-xs tracking-widest px-3 py-1 rounded-full">已額滿</span>
               </div>
               <h3 className="text-2xl font-light mb-1">12/12 ~ 12/13</h3>
               <div className="flex items-center gap-2 mb-6">
@@ -279,14 +282,11 @@ export default function TwoDayRetreat() {
 
               </div>
 
-              <a href="https://forms.gle/6q2nmZ8anrPKFN5F8" target="_blank" rel="noopener noreferrer">
-                <Button className="w-full bg-white text-emerald-800 hover:bg-amber-50 py-6 rounded-xl">
-                  <span className="flex items-center gap-2">
-                    立即報名
-                    <ArrowRight className="w-4 h-4" />
-                  </span>
-                </Button>
-              </a>
+              <Button disabled className="w-full bg-white/20 text-white/70 py-6 rounded-xl cursor-not-allowed">
+                <span className="flex items-center gap-2">
+                  已額滿
+                </span>
+              </Button>
             </motion.div>
           </div>
         </div>
