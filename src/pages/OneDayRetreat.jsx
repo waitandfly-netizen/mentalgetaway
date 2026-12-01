@@ -16,8 +16,10 @@ export default function OneDayRetreat() {
   ];
 
   const includes = [
-    "全程心靈導遊專業帶領",
-    "活動行政費"
+    "午餐",
+    "活動",
+    "茶席",
+    "心靈導遊帶領費"
   ];
 
   return (
@@ -186,7 +188,7 @@ export default function OneDayRetreat() {
               <p className="text-4xl font-light mb-3">NT$ 1,200<span className="text-lg text-emerald-200">/人</span></p>
               <div className="mb-4">
                 <p className="text-emerald-200 text-sm mb-1">場次</p>
-                <p className="text-white font-light">7/24（五）｜8/28（五）</p>
+                <p className="text-white font-light">12/19（六）</p>
               </div>
               
               <a href="https://forms.gle/KCYzFjRnw8CuoYKT6" target="_blank" rel="noopener noreferrer">
