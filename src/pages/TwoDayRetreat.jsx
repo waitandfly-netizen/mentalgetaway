@@ -126,11 +126,11 @@ export default function TwoDayRetreat() {
             viewport={{ once: true }}
           >
             <h2 className="text-3xl font-light text-stone-800 text-center mb-12">
-              關於這趟旅程
+              活動介紹
             </h2>
             <div className="text-stone-600 font-light leading-loose space-y-6">
               <p>
-                「二日放空營」是我們最受歡迎的旅程之一。用輕鬆度假的方式，透過兩天一夜的完整體驗，讓您有足夠的時間真正地「慢下來」。
+                「二日放空營」是我們最受歡迎的活動。透過輕鬆的方式，在兩天一夜的完整體驗裡，讓您有足夠的時間真正地「慢下來」。
               </p>
               <p>
                 活動中，從放鬆、飲食、獨處、靜心的四個向度，讓身心重新充電，並透過心靈導遊的帶領，更深入地認識自己的身體與情緒，練習活在當下，把「好好生活」品質帶回家繼續享用。
