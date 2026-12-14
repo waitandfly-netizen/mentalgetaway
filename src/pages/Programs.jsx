@@ -3,7 +3,7 @@ import SEOHead from '@/components/SEOHead';
 import { Link } from 'react-router-dom';
 import { createPageUrl } from '@/utils';
 import { motion } from 'framer-motion';
-import { ArrowRight, Sun, Moon, Mountain, Clock, Users, MapPin, Sparkles } from 'lucide-react';
+import { ArrowRight, Sun, Moon, Mountain, Clock, Users, Sparkles } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
 
 export default function Programs() {
@@ -37,7 +37,6 @@ export default function Programs() {
       features: ["站樁練習", "品茗靜心", "呼吸冥想練習", "自由探索時光"],
       duration: "約 8 小時",
       groupSize: "6-12 人",
-      location: "台北近郊山區",
       image: "https://spiritvacation.wordpress.com/wp-content/uploads/2024/03/img_20191124_101304.jpg?w=1024",
       link: "OneDayRetreat",
       icon: Sun,
@@ -50,7 +49,6 @@ export default function Programs() {
       features: ["靜心活動", "晨間冥想練習", "營養飲食調理", "舞動療癒"],
       duration: "2天1夜",
       groupSize: "8-15 人",
-      location: "宜蘭山區民宿",
       image: "https://spiritvacation.wordpress.com/wp-content/uploads/2024/02/s__381296664.jpg?w=1024",
       link: "TwoDayRetreat",
       icon: Moon,
@@ -63,7 +61,6 @@ export default function Programs() {
       features: ["靜默修習", "每日冥想課程", "飲食淨化", "一對一引導"],
       duration: "3-7 天",
       groupSize: "4-8 人",
-      location: "花東僻靜場地",
       image: "https://spiritvacation.wordpress.com/wp-content/uploads/2024/02/s__381304840_0.jpg?w=1024",
       link: "SilentRetreat",
       icon: Mountain,
@@ -76,7 +73,6 @@ export default function Programs() {
       features: ["洗滌身心靈", "靜心冥想", "飲食淨化", "心靈導遊從旁支持"],
       duration: "3-7 天",
       groupSize: "4-8 人",
-      location: "花東僻靜場地",
       image: "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698fc983574e659f561934f1/9c4e700ba_IMG_20220923_150004.jpg",
       link: "InvitationRetreat",
       icon: Sparkles,
@@ -181,7 +177,7 @@ export default function Programs() {
                     {program.description}
                   </p>
 
-                  <div className="grid grid-cols-3 gap-4 mb-8">
+                  <div className="grid grid-cols-2 gap-4 mb-8">
                     <div className="text-center p-4 bg-white rounded-xl">
                       <Clock className="w-5 h-5 text-stone-400 mx-auto mb-2" />
                       <p className="text-sm text-stone-600">{program.duration}</p>
@@ -189,10 +185,6 @@ export default function Programs() {
                     <div className="text-center p-4 bg-white rounded-xl">
                       <Users className="w-5 h-5 text-stone-400 mx-auto mb-2" />
                       <p className="text-sm text-stone-600">{program.groupSize}</p>
-                    </div>
-                    <div className="text-center p-4 bg-white rounded-xl">
-                      <MapPin className="w-5 h-5 text-stone-400 mx-auto mb-2" />
-                      <p className="text-sm text-stone-600">{program.location}</p>
                     </div>
                   </div>
 
