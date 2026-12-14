@@ -197,7 +197,7 @@ export default function Programs() {
                   </div>
 
                   <div className="mb-8">
-                    <p className="text-sm text-stone-500 mb-3">旅程亮點</p>
+                    <p className="text-sm text-stone-500 mb-3">活動亮點</p>
                     <div className="flex flex-wrap gap-2">
                       {program.features.map((feature) => (
                         <span 
