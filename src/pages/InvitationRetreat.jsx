@@ -81,7 +81,7 @@ export default function InvitationRetreat() {
             僻靜篇
           </h1>
           <p className="text-xl text-stone-200/90 font-light">
-            深入內在、深入安定
+            深入內在、享受寧靜與安定
           </p>
         </motion.div>
       </section>
