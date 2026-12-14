@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { createPageUrl } from '@/utils';
 import { motion } from 'framer-motion';
-import { Sun, Clock, Users, MapPin, Check, ArrowRight, Calendar } from 'lucide-react';
+import { Sun, Clock, Users, Check, ArrowRight } from 'lucide-react';
 import { Button } from "@/components/ui/button";
 
 export default function OneDayRetreat() {
@@ -48,12 +48,10 @@ export default function OneDayRetreat() {
       {/* Quick Info */}
       <section className="py-12 px-6 bg-white border-b border-stone-100">
         <div className="max-w-5xl mx-auto">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <div className="grid grid-cols-2 gap-6 max-w-xl mx-auto">
             {[
               { icon: Clock, label: "時長", value: "約 8 小時" },
-              { icon: Users, label: "人數", value: "6-12 人" },
-              { icon: MapPin, label: "地點", value: "台北近郊山區" },
-              { icon: Calendar, label: "梯次", value: "每月開團" }
+              { icon: Users, label: "人數", value: "6-12 人" }
             ].map((item, index) => (
               <motion.div
                 key={item.label}
