@@ -46,13 +46,6 @@ export default function SilentRetreat() {
     "旅遊平安保險"
   ];
 
-  const schedule = [
-    { activity: "放鬆引導｜芳香療癒" },
-    { activity: "直覺慢食｜獨處漫步" },
-    { activity: "晨間站樁｜品茶冥想" },
-    { activity: "舞動身心｜舒緩瑜伽" }
-  ];
-
   return (
     <div className="min-h-screen bg-stone-50">
       {/* Hero Section */}
@@ -152,32 +145,6 @@ export default function SilentRetreat() {
               </p>
             </div>
           </motion.div>
-        </div>
-      </section>
-
-      {/* Daily Schedule */}
-      <section className="py-24 px-6 bg-stone-100/50">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl font-light text-stone-800 text-center mb-4">
-            每日作息
-          </h2>
-          <p className="text-center text-stone-500 mb-16">參考行程，依實際情況可能微調</p>
-
-          <div className="grid md:grid-cols-2 gap-4">
-            {schedule.map((item, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, y: 10 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.08 }}
-                className="bg-white rounded-xl p-5 shadow-sm flex items-center gap-4"
-              >
-                <span className="text-emerald-500 text-lg">▪︎</span>
-                <span className="text-stone-600 text-sm">{item.activity}</span>
-              </motion.div>
-            ))}
-          </div>
         </div>
       </section>
 
