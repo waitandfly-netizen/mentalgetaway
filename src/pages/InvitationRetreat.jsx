@@ -171,16 +171,15 @@ export default function InvitationRetreat() {
           >
             <Sparkles className="w-12 h-12 text-violet-600 mx-auto mb-6" />
             <h2 className="text-3xl font-light text-stone-800 mb-6">
-              邀請制行程說明
+              邀請制說明
             </h2>
             <div className="text-stone-600 font-light leading-loose space-y-4 max-w-2xl mx-auto">
               <p>
-                僻靜篇採邀請制，由心靈導遊主動邀請合適的參加者。
+                僻靜篇採邀請制，由資深帶領人主動邀請合適的參加者。
                 行程完全免費，時間與內容將依據個人狀態量身規劃。
               </p>
               <p className="text-sm text-violet-700 font-normal">
-                若您對此行程有興趣，歡迎先參加我們其他的旅程體驗，
-                與心靈導遊建立連結。當時機成熟，邀請自然會到來。
+                若您對此行程有興趣，歡迎先參加我們其他的旅程體驗。
               </p>
             </div>
           </motion.div>
