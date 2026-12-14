@@ -78,7 +78,7 @@ export default function OneDayRetreat() {
             className="prose prose-lg prose-stone mx-auto"
           >
             <h2 className="text-3xl font-light text-stone-800 text-center mb-12">
-              關於這趟旅程
+              活動介紹
             </h2>
             <div className="text-stone-600 font-light leading-loose space-y-6">
               <p>
