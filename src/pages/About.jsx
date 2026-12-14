@@ -134,7 +134,7 @@ export default function About() {
               </p>
               
               <p className="text-lg text-stone-700 bg-stone-50 p-6 rounded-xl border-l-4 border-emerald-600">
-                如果你嚮往一種不靠努力修煉，以完全自然與平衡的方式覺醒，或許這趟旅程正是為你而準備的。
+                如果你嚮往一種不靠努力修煉，以完全自然與平衡的方式覺醒，或許這趟心靈遊覽正是為你而準備的。
               </p>
 
               <motion.div
