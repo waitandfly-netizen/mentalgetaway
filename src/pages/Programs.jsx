@@ -70,7 +70,7 @@ export default function Programs() {
       title: "僻靜篇",
       subtitle: "Invitation Only",
       description: "由資深帶領人邀請合適對象，規劃符合身心狀態之免費行程，不定期舉辦。",
-      features: ["洗滌身心靈", "靜心冥想", "飲食淨化", "心靈導遊從旁支持"],
+      features: ["洗滌身心靈", "靜心冥想", "飲食淨化"],
       duration: "3-7 天",
       groupSize: "4-8 人",
       image: "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698fc983574e659f561934f1/9c4e700ba_IMG_20220923_150004.jpg",
