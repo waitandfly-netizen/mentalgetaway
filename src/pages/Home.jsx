@@ -35,7 +35,7 @@ export default function Home() {
     {
       title: "僻靜篇",
       subtitle: "Invitation Only",
-      description: "由心靈導遊邀請，為您量身打造的身心靈旅程",
+      description: "深入內在、深入安定",
       image: "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/698fc983574e659f561934f1/9c4e700ba_IMG_20220923_150004.jpg",
       link: "InvitationRetreat",
       icon: Sparkles
