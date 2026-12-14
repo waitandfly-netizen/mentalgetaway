@@ -140,35 +140,6 @@ export default function TwoDayRetreat() {
         </div>
       </section>
 
-      {/* Schedule */}
-      <section className="py-24 px-6 bg-stone-100/50">
-        <div className="max-w-3xl mx-auto">
-          <h2 className="text-3xl font-light text-stone-800 text-center mb-16">
-            行程導覽
-          </h2>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            {[
-              "放鬆引導｜芳香療癒",
-              "直覺慢食｜獨處漫步",
-              "晨間站樁｜品茶冥想",
-              "舞動身心｜舒緩瑜伽"
-            ].map((item, index) => (
-              <motion.div
-                key={item}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.07 }}
-                className="bg-white rounded-2xl p-5 shadow-sm flex items-center justify-center text-center"
-              >
-                <span className="text-stone-700 font-light">▪︎ {item}</span>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Pricing */}
       <section className="py-24 px-6 bg-white">
         <div className="max-w-5xl mx-auto">
