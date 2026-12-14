@@ -125,7 +125,7 @@ export default function Programs() {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.3 }}
           >
-            選擇適合您的方式，開始一段療癒身心的旅途
+            選擇適合您的療癒身心方式
           </motion.p>
 
           <div className="space-y-24">
