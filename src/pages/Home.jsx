@@ -19,7 +19,7 @@ export default function Home() {
     {
       title: "二日放空營",
       subtitle: "Weekend Escape",
-      description: "兩天一夜的身心充電",
+      description: "兩天一夜的心靈遊覽",
       image: "https://spiritvacation.wordpress.com/wp-content/uploads/2024/03/line_album_240313_12.jpg",
       link: "TwoDayRetreat",
       icon: Moon

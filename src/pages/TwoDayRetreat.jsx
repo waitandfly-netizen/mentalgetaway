@@ -66,7 +66,7 @@ export default function TwoDayRetreat() {
             二日放空營
           </h1>
           <p className="text-xl text-stone-200/90 font-light">
-            兩天一夜的身心充電
+            兩天一夜的心靈遊覽
           </p>
         </motion.div>
       </section>
