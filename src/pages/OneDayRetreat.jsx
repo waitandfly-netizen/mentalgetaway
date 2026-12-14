@@ -94,12 +94,12 @@ export default function OneDayRetreat() {
             </h2>
             <div className="text-stone-600 font-light leading-loose space-y-6">
               <p>
-                為忙碌的都市人設計的輕旅程。
+                為忙碌的都市人設計的輕鬆充電方式。
                 在這一天裡，我們將暫時放下手機、放下工作、放下煩惱，
                 全然地投入大自然的懷抱。
               </p>
               <p>
-                在心靈導遊的引領下，
+                透過活動安排，
                 好好地呼吸和放空，讓身體重新找到穩定軸心。你會發現～
                 原來真正的放鬆，不必做很多事，只需要讓自己在當下。
               </p>
