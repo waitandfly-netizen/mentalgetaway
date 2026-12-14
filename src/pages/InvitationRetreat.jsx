@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { createPageUrl } from '@/utils';
 import { motion } from 'framer-motion';
-import { Sparkles, Clock, Users, Check, ArrowRight, Calendar, Heart, Compass, Leaf, Hand } from 'lucide-react';
+import { Sparkles, Clock, Users, ArrowRight, Calendar, Heart, Compass, Leaf, Hand } from 'lucide-react';
 import { Button } from "@/components/ui/button";
 
 export default function InvitationRetreat() {
@@ -27,15 +27,6 @@ export default function InvitationRetreat() {
       title: "資深帶領人從旁支持",
       description: "資深帶領人全程陪伴與個別引導"
     }
-  ];
-
-  const includes = [
-    "心靈導遊全程帶領",
-    "全程住宿",
-    "活動期間全部餐食",
-    "靜心活動與課程",
-    "一對一引導時間",
-    "旅遊平安保險"
   ];
 
   const schedule = [
@@ -196,35 +187,6 @@ export default function InvitationRetreat() {
           </motion.div>
         </div>
       </section>
-
-      {/* What's Included */}
-      <section className="py-24 px-6 bg-stone-100/50">
-        <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-3xl font-light text-stone-800 mb-12">行程包含</h2>
-          <div className="flex flex-wrap justify-center gap-4">
-            {includes.map((item, index) => (
-              <motion.div
-                key={item}
-                initial={{ opacity: 0, scale: 0.9 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.05 }}
-                className="flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm"
-              >
-                <Check className="w-4 h-4 text-violet-600" />
-                <span className="text-stone-600 text-sm">{item}</span>
-              </motion.div>
-            ))}
-          </div>
-          <p className="mt-8 text-violet-700 font-medium">
-            ✨ 本行程完全免費
-          </p>
-          <p className="mt-2 text-stone-400 text-sm">
-            * 交通費用請自理，可協助安排花東接駁
-          </p>
-        </div>
-      </section>
-
 
     </div>
   );
