@@ -8,9 +8,8 @@ import { Button } from "@/components/ui/button";
 export default function OneDayRetreat() {
   const includes = [
     "午餐",
-    "活動",
     "茶席",
-    "帶領費"
+    "活動帶領費"
   ];
 
   return (
