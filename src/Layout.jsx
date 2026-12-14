@@ -28,8 +28,8 @@ export default function Layout({ children, currentPageName }) {
 
   const navLinks = [
     { name: '初心緣起', page: 'About' },
-    { name: '旅程介紹', page: 'Programs', children: [
-      { name: '旅程篇章', page: 'Programs' },
+    { name: '活動介紹', page: 'Programs', children: [
+      { name: '活動篇章', page: 'Programs' },
       { name: '參加者心得', page: 'Testimonials' },
       { name: '常見問題', page: 'FAQ' },
     ]},
@@ -37,10 +37,10 @@ export default function Layout({ children, currentPageName }) {
       { name: '心靈導遊介紹', page: 'Guide' },
       { name: '心靈專欄', page: 'GuideArticles' },
     ]},
-    { name: '旅程紀錄', children: [
+    { name: '活動紀錄', children: [
       { name: '一日放空行', page: 'Retreat2020WarmDong' },
       { name: '二日放空營', children: [
-        { name: '2017年旅程', page: 'Retreat2017' },
+        { name: '2017年活動', page: 'Retreat2017' },
       ]},
     ]},
     { name: '蛻變故事', page: 'TransformationStories' },
@@ -235,7 +235,7 @@ export default function Layout({ children, currentPageName }) {
             </div>
             
             <div>
-              <h4 className="text-white text-sm tracking-wider mb-4">旅程篇章</h4>
+              <h4 className="text-white text-sm tracking-wider mb-4">活動篇章</h4>
               <div className="space-y-2">
                 <Link to={createPageUrl('OneDayRetreat')} className="block text-sm hover:text-white transition-colors">一日放空行</Link>
                 <Link to={createPageUrl('TwoDayRetreat')} className="block text-sm hover:text-white transition-colors">二日放空營</Link>
