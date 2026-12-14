@@ -176,10 +176,9 @@ export default function SilentRetreat() {
       {/* Pricing Options */}
       <section className="py-24 px-6 bg-white">
         <div className="max-w-5xl mx-auto">
-          <h2 className="text-3xl font-light text-stone-800 text-center mb-4">
-            活動安排
+          <h2 className="text-3xl font-light text-stone-800 text-center mb-16">
+            梯次與費用
           </h2>
-          <p className="text-center text-stone-500 mb-16">依您的時間與需求，為您安排適合的天數</p>
 
           <div className="max-w-md mx-auto">
             {options.map((option, index) => (
