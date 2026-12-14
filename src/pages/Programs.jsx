@@ -69,7 +69,7 @@ export default function Programs() {
     {
       title: "僻靜篇",
       subtitle: "Invitation Only",
-      description: "由心靈導遊邀請合適對象，規劃符合身心狀態之免費行程，不定期舉辦。",
+      description: "由資深帶領人邀請合適對象，規劃符合身心狀態之免費行程，不定期舉辦。",
       features: ["洗滌身心靈", "靜心冥想", "飲食淨化", "心靈導遊從旁支持"],
       duration: "3-7 天",
       groupSize: "4-8 人",
