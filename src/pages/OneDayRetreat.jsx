@@ -10,7 +10,7 @@ export default function OneDayRetreat() {
     "午餐",
     "活動",
     "茶席",
-    "心靈導遊帶領費"
+    "帶領費"
   ];
 
   return (
