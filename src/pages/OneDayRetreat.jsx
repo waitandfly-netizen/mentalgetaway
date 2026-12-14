@@ -6,15 +6,6 @@ import { Sun, Clock, Users, MapPin, Check, ArrowRight, Calendar } from 'lucide-r
 import { Button } from "@/components/ui/button";
 
 export default function OneDayRetreat() {
-  const schedule = [
-    { time: "09:00", activity: "集合" },
-    { time: "10:00", activity: "開場引導" },
-    { time: "10:30", activity: "森林健行-站樁體驗" },
-    { time: "12:00", activity: "午餐休憩" },
-    { time: "13:30", activity: "放空練習" },
-    { time: "15:30", activity: "賦歸" }
-  ];
-
   const includes = [
     "午餐",
     "活動",
@@ -105,47 +96,6 @@ export default function OneDayRetreat() {
               </p>
             </div>
           </motion.div>
-        </div>
-      </section>
-
-      {/* Schedule */}
-      <section className="py-24 px-6 bg-stone-100/50">
-        <div className="max-w-4xl mx-auto">
-          <motion.h2 
-            className="text-3xl font-light text-stone-800 text-center mb-16"
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-          >
-            行程安排
-          </motion.h2>
-
-          <div className="relative">
-            <div className="absolute left-8 top-0 bottom-0 w-px bg-emerald-200 hidden md:block" />
-            
-            <div className="space-y-6">
-              {schedule.map((item, index) => (
-                <motion.div
-                  key={item.time}
-                  initial={{ opacity: 0, x: -20 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ delay: index * 0.1 }}
-                  className="flex gap-6 items-start"
-                >
-                  <div className="w-16 flex-shrink-0 text-right hidden md:block">
-                    <span className="text-emerald-700 font-medium">{item.time}</span>
-                  </div>
-                  <div className="w-4 h-4 rounded-full bg-emerald-500 border-4 border-emerald-100 flex-shrink-0 mt-1 hidden md:block" />
-                  <div className="flex-1 bg-white rounded-xl p-6 shadow-sm">
-                    <span className="text-emerald-700 font-medium md:hidden">{item.time}</span>
-                    <h3 className="font-medium text-stone-800">{item.activity}</h3>
-                    {item.description && <p className="text-stone-500 font-light text-sm mt-1">{item.description}</p>}
-                  </div>
-                </motion.div>
-              ))}
-            </div>
-          </div>
         </div>
       </section>
 
