@@ -148,6 +148,31 @@ export default function SilentRetreat() {
         </div>
       </section>
 
+      {/* What's Included */}
+      <section className="py-24 px-6 bg-stone-100/50">
+        <div className="max-w-4xl mx-auto text-center">
+          <h2 className="text-3xl font-light text-stone-800 mb-12">費用包含</h2>
+          <div className="flex flex-wrap justify-center gap-4">
+            {includes.map((item, index) => (
+              <motion.div
+                key={item}
+                initial={{ opacity: 0, scale: 0.9 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true }}
+                transition={{ delay: index * 0.05 }}
+                className="flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm"
+              >
+                <Check className="w-4 h-4 text-emerald-600" />
+                <span className="text-stone-600 text-sm">{item}</span>
+              </motion.div>
+            ))}
+          </div>
+          <p className="mt-8 text-stone-400 text-sm">
+            * 交通費用請自理，可協助安排花東接駁
+          </p>
+        </div>
+      </section>
+
       {/* Pricing Options */}
       <section className="py-24 px-6 bg-white">
         <div className="max-w-5xl mx-auto">
@@ -181,31 +206,6 @@ export default function SilentRetreat() {
               </motion.div>
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* What's Included */}
-      <section className="py-24 px-6 bg-stone-100/50">
-        <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-3xl font-light text-stone-800 mb-12">費用包含</h2>
-          <div className="flex flex-wrap justify-center gap-4">
-            {includes.map((item, index) => (
-              <motion.div
-                key={item}
-                initial={{ opacity: 0, scale: 0.9 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.05 }}
-                className="flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm"
-              >
-                <Check className="w-4 h-4 text-emerald-600" />
-                <span className="text-stone-600 text-sm">{item}</span>
-              </motion.div>
-            ))}
-          </div>
-          <p className="mt-8 text-stone-400 text-sm">
-            * 交通費用請自理，可協助安排花東接駁
-          </p>
         </div>
       </section>
 
