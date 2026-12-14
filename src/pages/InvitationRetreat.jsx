@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { createPageUrl } from '@/utils';
 import { motion } from 'framer-motion';
-import { Sparkles, Clock, Users, MapPin, Check, ArrowRight, Calendar, Heart, Compass, Leaf } from 'lucide-react';
+import { Sparkles, Clock, Users, MapPin, Check, ArrowRight, Calendar, Heart, Compass, Leaf, Hand } from 'lucide-react';
 import { Button } from "@/components/ui/button";
 
 export default function InvitationRetreat() {
@@ -21,6 +21,11 @@ export default function InvitationRetreat() {
       icon: Leaf,
       title: "淨化飲食",
       description: "清淡純淨的飲食安排，讓身體獲得深層休息"
+    },
+    {
+      icon: Hand,
+      title: "心靈導遊從旁支持",
+      description: "資深心靈導遊全程陪伴與個別引導"
     }
   ];
 
@@ -110,7 +115,7 @@ export default function InvitationRetreat() {
       {/* Features */}
       <section className="py-20 px-6 bg-violet-900 text-white">
         <div className="max-w-5xl mx-auto">
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-4 gap-8">
             {features.map((item, index) => (
               <motion.div
                 key={item.title}
