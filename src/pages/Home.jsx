@@ -158,7 +158,7 @@ export default function Home() {
             </p>
             <div className="h-5" />
             <p className="text-2xl xl:text-3xl text-white font-light tracking-widest leading-relaxed drop-shadow-md">
-              真實旅程，
+              尋回真實，
             </p>
             <p className="text-2xl xl:text-3xl text-white font-light tracking-widest leading-relaxed drop-shadow-md pl-10">
               一趟美好滋養的出走
@@ -190,7 +190,7 @@ export default function Home() {
               <span className="block pl-8">回到寧靜心靈的綠洲</span>
             </p>
             <p className="text-lg sm:text-xl md:text-2xl text-stone-200/80 font-light tracking-widest leading-relaxed">
-              <span className="block">真實旅程，</span>
+              <span className="block">尋回真實，</span>
               <span className="block pl-8">一趟美好滋養的出走</span>
             </p>
           </div>
@@ -225,7 +225,7 @@ export default function Home() {
               <div className="w-12 h-px bg-emerald-700/30 mx-auto my-10" />
               <p>品嚐在地優質原型食物，滿足身體對營養真正的需要</p>
               <div className="w-12 h-px bg-emerald-700/30 mx-auto my-10" />
-              <p>讓真實，而美好的旅程，成為滋養生命的安定與養分</p>
+              <p>讓真實，而美好的假期，成為滋養生命的安定與養分</p>
             </div>
           </motion.div>
         </div>
@@ -299,7 +299,7 @@ export default function Home() {
           >
             <p className="text-emerald-700/80 tracking-[0.3em] text-sm mb-4">A GLIMPSE OF THE JOURNEY</p>
             <h2 className="text-3xl md:text-4xl font-light text-stone-800 tracking-wide">
-              旅程的模樣
+              活動花絮
             </h2>
           </motion.div>
           <motion.div 
