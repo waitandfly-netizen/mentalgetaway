@@ -177,9 +177,9 @@ export default function SilentRetreat() {
       <section className="py-24 px-6 bg-white">
         <div className="max-w-5xl mx-auto">
           <h2 className="text-3xl font-light text-stone-800 text-center mb-4">
-            選擇您的旅程
+            活動安排
           </h2>
-          <p className="text-center text-stone-500 mb-16">依您的時間與需求，選擇適合的天數</p>
+          <p className="text-center text-stone-500 mb-16">依您的時間與需求，為您安排適合的天數</p>
 
           <div className="max-w-md mx-auto">
             {options.map((option, index) => (
@@ -195,12 +195,15 @@ export default function SilentRetreat() {
                 <p className="text-sm mb-6 text-emerald-200">
                   {option.description}
                 </p>
-                <p className="text-2xl font-light mb-8">
+                <p className="text-2xl font-light mb-4">
                   {option.price}
+                </p>
+                <p className="text-sm text-emerald-200 mb-8">
+                  若有興趣，歡迎與心靈假期團隊聯繫
                 </p>
                 <Link to={createPageUrl("Contact")}>
                   <Button className="w-full py-6 rounded-xl bg-white text-emerald-800 hover:bg-amber-50">
-                    立即報名
+                    與心靈假期團隊聯繫
                   </Button>
                 </Link>
               </motion.div>
