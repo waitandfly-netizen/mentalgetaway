@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { createPageUrl } from '@/utils';
 import { motion } from 'framer-motion';
-import { Mountain, Clock, Users, MapPin, Check, ArrowRight, Calendar, Leaf, Wind, Droplet } from 'lucide-react';
+import { Mountain, Clock, Users, Check, ArrowRight, Leaf, Wind, Droplet } from 'lucide-react';
 import { Button } from "@/components/ui/button";
 
 export default function SilentRetreat() {
@@ -88,12 +88,10 @@ export default function SilentRetreat() {
       {/* Quick Info */}
       <section className="py-12 px-6 bg-white border-b border-stone-100">
         <div className="max-w-5xl mx-auto">
-          <div className="grid grid-cols-2 md:grid-cols-5 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
             {[
               { icon: Clock, label: "時長", value: "3-7 天" },
               { icon: Users, label: "人數", value: "4-8 人" },
-              { icon: MapPin, label: "地點", value: "花東僻靜場地" },
-              { icon: Calendar, label: "梯次", value: "季節性開團" },
               { icon: Check, label: "參加條件", value: "參加六次以上二日放空篇" }
             ].map((item, index) => (
               <motion.div
